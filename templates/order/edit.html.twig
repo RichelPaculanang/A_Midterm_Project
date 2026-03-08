@@ -10,7 +10,7 @@
         background: white;
         padding: 30px;
         border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .form-header {
@@ -20,7 +20,7 @@
     }
 
     .form-header h1 {
-        color: #5d4037;
+        color: #3F3195;
         font-size: 24px;
         font-weight: 600;
         margin: 0;
@@ -40,12 +40,12 @@
     }
 
     .order-info-label {
-        color: #8d6e63;
+        color: #A09EAE;
         font-weight: 500;
     }
 
     .order-info-value {
-        color: #5d4037;
+        color: #3F3195;
         font-weight: 600;
     }
 
@@ -55,7 +55,7 @@
 
     .form-label {
         display: block;
-        color: #5d4037;
+        color: #3F3195;
         font-weight: 500;
         margin-bottom: 8px;
         font-size: 14px;
@@ -72,13 +72,13 @@
 
     .form-select:focus {
         outline: none;
-        border-color: #6d4c41;
-        box-shadow: 0 0 0 3px rgba(109, 76, 65, 0.1);
+        border-color: #3F3195;
+        box-shadow: 0 0 0 3px rgba(63, 49, 149, 0.1);
     }
 
     .form-help {
         font-size: 12px;
-        color: #8d6e63;
+        color: #A09EAE;
         margin-top: 5px;
     }
 
@@ -105,17 +105,17 @@
     }
 
     .btn-primary {
-        background: #6d4c41;
+        background: #3F3195;
         color: white;
     }
 
     .btn-primary:hover {
-        background: #5d4037;
+        background: #A09EAE;
     }
 
     .btn-secondary {
         background: #e0e0e0;
-        color: #5d4037;
+        color: #3F3195;
     }
 
     .btn-secondary:hover {
@@ -150,7 +150,7 @@
     }
 
     .status-option:hover {
-        border-color: #6d4c41;
+        border-color: #3F3195;
         background: #f8f5f2;
     }
 
@@ -215,9 +215,6 @@
 
         <div class="form-actions">
             <button type="submit" class="btn btn-primary">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 18px; height: 18px;">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
-                </svg>
                 Update Order
             </button>
             <a href="{{ path('app_order_show', {'id': order.id}) }}" class="btn btn-secondary">Cancel</a>

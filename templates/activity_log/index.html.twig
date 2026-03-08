@@ -5,7 +5,7 @@
 {% block body %}
 <style>
     .activity-header {
-        background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+        background: #3F3195;
         color: white;
         padding: 2rem;
         border-radius: 15px;
@@ -33,29 +33,14 @@
         height: 4px;
     }
     
-    .stat-card.primary::before { background: linear-gradient(90deg, #6d4c41, #8d6e63); }
-    .stat-card.success::before { background: linear-gradient(90deg, #a1887f, #bcaaa4); }
-    .stat-card.info::before { background: linear-gradient(90deg, #5d4037, #6d4c41); }
+    .stat-card.primary::before { background: #3F3195; }
+    .stat-card.success::before { background: #3F3195; }
+    .stat-card.info::before { background: #3F3195; }
     
     .stat-card:hover {
-        transform: translateY(-5px);
-        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        transform: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
     }
-    
-    .stat-icon {
-        width: 60px;
-        height: 60px;
-        border-radius: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 1.5rem;
-        margin-bottom: 1rem;
-    }
-    
-    .stat-card.primary .stat-icon { background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%); color: white; }
-    .stat-card.success .stat-icon { background: linear-gradient(135deg, #a1887f 0%, #8d6e63 100%); color: white; }
-    .stat-card.info .stat-icon { background: linear-gradient(135deg, #795548 0%, #6d4c41 100%); color: white; }
     
     .stat-number {
         font-size: 2.5rem;
@@ -81,7 +66,7 @@
     }
     
     .logs-card-header {
-        background: linear-gradient(135deg, #f6f8fb 0%, #ffffff 100%);
+        background: #f6f8fb;
         padding: 1.5rem;
         border-bottom: 2px solid #e2e8f0;
     }
@@ -95,8 +80,8 @@
     }
     
     .filter-buttons .btn:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        transform: none;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.08);
     }
     
     .table-modern {
@@ -121,7 +106,7 @@
     
     .table-modern tbody tr:hover {
         background: #f7fafc;
-        transform: scale(1.01);
+        transform: none;
     }
     
     .table-modern td {
@@ -140,26 +125,26 @@
     }
     
     .badge-role {
-        background: linear-gradient(135deg, #6d4c41 0%, #5d4037 100%);
+        background: #3F3195;
         color: white;
     }
     
-    .badge-action-login { background: linear-gradient(135deg, #8d6e63 0%, #a1887f 100%); color: white; }
-    .badge-action-logout { background: linear-gradient(135deg, #bcaaa4 0%, #d7ccc8 100%); color: #4a5568; }
-    .badge-action-create { background: linear-gradient(135deg, #795548 0%, #8d6e63 100%); color: white; }
-    .badge-action-update { background: linear-gradient(135deg, #a1887f 0%, #bcaaa4 100%); color: white; }
-    .badge-action-delete { background: linear-gradient(135deg, #d84315 0%, #ff6f00 100%); color: white; }
+    .badge-action-login { background: #3F3195; color: white; }
+    .badge-action-logout { background: #3F3195; color: white; }
+    .badge-action-create { background: #3F3195; color: white; }
+    .badge-action-update { background: #3F3195; color: white; }
+    .badge-action-delete { background: #3F3195; color: white; }
     
     .user-link {
-        color: #6d4c41;
+        color: #3F3195;
         text-decoration: none;
         font-weight: 500;
         transition: color 0.2s ease;
     }
-    
+
     .user-link:hover {
-        color: #5d4037;
-        text-decoration: underline;
+        color: #3F3195;
+        text-decoration: none;
     }
     
     .timestamp {
@@ -192,12 +177,12 @@
         <div class="d-flex justify-content-between align-items-center">
             <div>
                 <h1 class="mb-2">
-                    <i class="fas fa-history"></i> Activity Logs
+                    Activity Logs
                 </h1>
                 <p class="mb-0 opacity-75">Monitor all system activities and user actions</p>
             </div>
             <a href="{{ path('app_dashboard_index') }}" class="btn btn-light btn-lg">
-                <i class="fas fa-arrow-left me-2"></i> Dashboard
+                Dashboard
             </a>
         </div>
     </div>
@@ -206,27 +191,18 @@
     <div class="row g-4 mb-4">
         <div class="col-md-4">
             <div class="stat-card primary">
-                <div class="stat-icon">
-                    <i class="fas fa-database"></i>
-                </div>
                 <h2 class="stat-number">{{ statistics.total }}</h2>
                 <p class="stat-label mb-0">Total Logs</p>
             </div>
         </div>
         <div class="col-md-4">
             <div class="stat-card success">
-                <div class="stat-icon">
-                    <i class="fas fa-calendar-day"></i>
-                </div>
                 <h2 class="stat-number">{{ statistics.today }}</h2>
                 <p class="stat-label mb-0">Today's Activity</p>
             </div>
         </div>
         <div class="col-md-4">
             <div class="stat-card info">
-                <div class="stat-icon">
-                    <i class="fas fa-chart-line"></i>
-                </div>
                 <h2 class="stat-number">{{ logs|length }}</h2>
                 <p class="stat-label mb-0">Recent Actions</p>
             </div>
@@ -237,26 +213,26 @@
     <div class="logs-card mb-4">
         <div class="logs-card-header">
             <h5 class="mb-3">
-                <i class="fas fa-filter me-2"></i> Filter by Action
+                Filter by Action
             </h5>
             <div class="filter-buttons">
                 <a href="{{ path('app_activity_log_index') }}" class="btn btn-outline-dark">
-                    <i class="fas fa-list me-1"></i> All
+                    All
                 </a>
                 <a href="{{ path('app_activity_log_by_action', {action: 'login'}) }}" class="btn btn-outline-success">
-                    <i class="fas fa-sign-in-alt me-1"></i> Login
+                    Login
                 </a>
                 <a href="{{ path('app_activity_log_by_action', {action: 'logout'}) }}" class="btn btn-outline-secondary">
-                    <i class="fas fa-sign-out-alt me-1"></i> Logout
+                    Logout
                 </a>
                 <a href="{{ path('app_activity_log_by_action', {action: 'create'}) }}" class="btn btn-outline-primary">
-                    <i class="fas fa-plus me-1"></i> Create
+                    Create
                 </a>
                 <a href="{{ path('app_activity_log_by_action', {action: 'update'}) }}" class="btn btn-outline-warning">
-                    <i class="fas fa-edit me-1"></i> Update
+                    Update
                 </a>
                 <a href="{{ path('app_activity_log_by_action', {action: 'delete'}) }}" class="btn btn-outline-danger">
-                    <i class="fas fa-trash me-1"></i> Delete
+                    Delete
                 </a>
             </div>
         </div>
@@ -266,7 +242,7 @@
     <div class="logs-card">
         <div class="logs-card-header">
             <h5 class="mb-0">
-                <i class="fas fa-clipboard-list me-2"></i> Recent Activity
+                Recent Activity
             </h5>
         </div>
         <div class="table-responsive">
@@ -289,10 +265,15 @@
                             <strong class="text-muted">#{{ log.userId }}</strong>
                         </td>
                         <td>
-                            <a href="{{ path('app_activity_log_by_user', {userId: log.userId}) }}" class="user-link">
-                                <i class="fas fa-user me-1"></i>
-                                {{ log.username }}
-                            </a>
+                            {% if log.userId is defined and log.userId is not empty %}
+                                <a href="{{ path('app_activity_log_by_user', {userId: log.userId}) }}" class="user-link">
+                                    {{ log.username }}
+                                </a>
+                            {% else %}
+                                <span class="user-link text-muted">
+                                    {{ log.username }}
+                                </span>
+                            {% endif %}
                         </td>
                         <td>
                             <span class="badge badge-modern badge-role">
@@ -302,15 +283,10 @@
                         <td>
                             <span class="badge badge-modern badge-action-{{ log.action|lower }}">
                                 {% if log.action == 'LOGIN' %}
-                                    <i class="fas fa-sign-in-alt me-1"></i>
                                 {% elseif log.action == 'LOGOUT' %}
-                                    <i class="fas fa-sign-out-alt me-1"></i>
                                 {% elseif log.action == 'CREATE' %}
-                                    <i class="fas fa-plus me-1"></i>
                                 {% elseif log.action == 'UPDATE' %}
-                                    <i class="fas fa-edit me-1"></i>
                                 {% elseif log.action == 'DELETE' %}
-                                    <i class="fas fa-trash me-1"></i>
                                 {% endif %}
                                 {{ log.action }}
                             </span>
@@ -327,7 +303,6 @@
                         </td>
                         <td>
                             <span class="ip-address">
-                                <i class="fas fa-globe me-1"></i>
                                 {{ log.ipAddress ?? 'N/A' }}
                             </span>
                         </td>
@@ -336,7 +311,6 @@
                     <tr>
                         <td colspan="7">
                             <div class="empty-state">
-                                <i class="fas fa-inbox"></i>
                                 <h5>No Activity Logs Found</h5>
                                 <p class="text-muted">There are no recorded activities yet.</p>
                             </div>

@@ -14,4 +14,10 @@ class DefaultController extends AbstractController
         // Redirect root (/) to the login page
         return $this->redirectToRoute('app_login');
     }
+
+    #[Route('/test', name: 'test')]
+    public function test(): Response
+    {
+        return new Response('Test OK - App is working!');
+    }
 }

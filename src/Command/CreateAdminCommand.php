@@ -13,7 +13,7 @@ use Symfony\Component\PasswordHasher\Hasher\UserPasswordHasherInterface;
 
 #[AsCommand(
     name: 'app:create-admin',
-    description: 'Create an admin user for Carpe Diem',
+    description: 'CAfAE',
 )]
 class CreateAdminCommand extends Command
 {
@@ -28,7 +28,7 @@ class CreateAdminCommand extends Command
     {
         $io = new SymfonyStyle($input, $output);
 
-        $io->title('🎯 Create Admin User - Carpe Diem');
+        $io->title('🎯 CAfAE');
 
         $email = 'admin@carpediem.com';
         $password = 'admin123';

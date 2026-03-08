@@ -20,36 +20,36 @@ class UserFixtures extends Fixture
     {
         // Create ADMIN user
         $admin = new User();
-        $admin->setEmail('admin@carpediem.com');
+        $admin->setEmail('admin@gmail.com');
         $admin->setRoles(['ROLE_ADMIN']);
         $admin->setIsActive(true);
         $hashedPassword = $this->passwordHasher->hashPassword(
             $admin,
-            'Admin123!'
+            'admin123'
         );
         $admin->setPassword($hashedPassword);
         $manager->persist($admin);
 
         // Create STAFF user
         $staff = new User();
-        $staff->setEmail('staff@carpediem.com');
+        $staff->setEmail('staff@gmail.com');
         $staff->setRoles(['ROLE_STAFF']);
         $staff->setIsActive(true);
         $hashedPassword = $this->passwordHasher->hashPassword(
             $staff,
-            'Staff123!'
+            'staff123'
         );
         $staff->setPassword($hashedPassword);
         $manager->persist($staff);
 
         // Create CUSTOMER user
         $customer = new User();
-        $customer->setEmail('customer@carpediem.com');
+        $customer->setEmail('customer@gmail.com');
         $customer->setRoles(['ROLE_USER']);
         $customer->setIsActive(true);
         $hashedPassword = $this->passwordHasher->hashPassword(
             $customer,
-            'Customer123!'
+            'customer123'
         );
         $customer->setPassword($hashedPassword);
         $manager->persist($customer);

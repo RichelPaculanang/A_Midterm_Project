@@ -1,6 +1,6 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Products - Carpe Diem{% endblock %}
+{% block title %}Products - CAfAE{% endblock %}
 
 {% block body %}
 <style>
@@ -21,7 +21,7 @@
     }
 
     .page-header h1 {
-        color: #5d4037;
+        color: #3F3195;
         font-size: 28px;
         font-weight: 600;
         margin: 0;
@@ -40,21 +40,17 @@
     }
 
     .btn-create {
-        background: linear-gradient(135deg, #6d4c41 0%, #8d6e63 100%);
+        background: linear-gradient(135deg, #3F3195 0%, #3F3195 100%);
         color: white;
         box-shadow: 0 4px 12px rgba(93, 64, 55, 0.3);
-    }
-
-    .btn-create:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(93, 64, 55, 0.4);
+               box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .content-card {
         background: white;
         border-radius: 12px;
         padding: 30px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+               box-shadow: 0 4px 12px rgba(63, 49, 149, 0.3);
     }
 
     .products-grid {
@@ -64,64 +60,64 @@
         margin-bottom: 30px;
     }
 
-    .product-card {
-        background: #f8f5f2;
+               box-shadow: 0 8px 20px rgba(63, 49, 149, 0.15);
+               border-color: #3F3195;
         border-radius: 12px;
         padding: 25px;
-        transition: all 0.3s ease;
+               color: #3F3195;
         border: 2px solid transparent;
     }
 
     .product-card:hover {
         transform: translateY(-4px);
         box-shadow: 0 8px 20px rgba(93, 64, 55, 0.15);
-        border-color: #8d6e63;
-    }
+               background: #3F3195;
+               color: white;
 
     .product-header {
         display: flex;
         justify-content: space-between;
         align-items: start;
-        margin-bottom: 15px;
+               color: #3F3195;
     }
 
     .product-header h3 {
         color: #5d4037;
-        font-size: 20px;
+               color: #3F3195;
         font-weight: 600;
         margin: 0;
         flex: 1;
     }
 
     .product-type {
-        background: #6d4c41;
+               color: #3F3195;
         color: white;
         padding: 4px 12px;
         border-radius: 20px;
-        font-size: 11px;
+               color: #3F3195;
         font-weight: 600;
         text-transform: uppercase;
         letter-spacing: 0.5px;
     }
 
-    .product-price {
-        font-size: 24px;
+               box-shadow: 0 8px 20px rgba(63, 49, 149, 0.15);
+               border-color: #3F3195;
         font-weight: 700;
         color: #6d4c41;
-        margin-bottom: 20px;
-    }
-
+               background: white;
+               color: #3F3195;
+               border: 2px solid #3F3195;
     .product-nutrition {
         background: white;
-        border-radius: 8px;
+               background: #3F3195;
         padding: 15px;
         margin-bottom: 20px;
     }
-
+               background: #3F3195;
     .product-nutrition h4 {
         font-size: 13px;
         color: #8d6e63;
-        margin: 0 0 12px 0;
+               background: #3F3195;
         text-transform: uppercase;
         letter-spacing: 0.5px;
         font-weight: 600;
@@ -220,13 +216,7 @@
     <div class="content-card">
         {% if products is empty %}
             <div class="no-records">
-                <svg fill="none" stroke="#8d6e63" viewBox="0 0 24 24" style="width: 60px; height: 60px; margin: 0 auto 20px; display: block;">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
-                </svg>
                 <p>No products found. Start by adding your first product!</p>
-                <div style="margin-top: 20px;">
-                    <a href="{{ path('app_dashboard_product_new') }}" class="btn btn-create">+ Add First Product</a>
-                </div>
             </div>
         {% else %}
             <div class="products-grid">

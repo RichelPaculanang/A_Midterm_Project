@@ -1,6 +1,6 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}{{ product.name }} - Carpe Diem{% endblock %}
+{% block title %}{{ product.name }} - CAfAE{% endblock %}
 
 {% block body %}
 <style>
@@ -14,7 +14,7 @@
         display: inline-flex;
         align-items: center;
         gap: 8px;
-        color: #8d6e63;
+        color: #3F3195;
         text-decoration: none;
         font-size: 14px;
         font-weight: 500;
@@ -22,15 +22,15 @@
         padding: 8px 16px;
         background: white;
         border-radius: 8px;
-        box-shadow: 0 2px 4px rgba(93, 64, 55, 0.1);
+        box-shadow: 0 2px 4px rgba(63, 49, 149, 0.1);
         transition: all 0.3s ease;
     }
 
     .back-link:hover {
-        color: #6d4037;
+        color: #3F3195;
         background: #f8f5f2;
-        transform: translateY(-2px);
-        box-shadow: 0 4px 8px rgba(93, 64, 55, 0.15);
+        transform: none;
+        box-shadow: 0 2px 4px rgba(63, 49, 149, 0.1);
     }
 
     .page-header {
@@ -40,7 +40,7 @@
         background: white;
         padding: 25px 30px;
         border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
         margin-bottom: 30px;
     }
 
@@ -62,8 +62,8 @@
     }
 
     .product-card:hover {
-        border-color: #8d6e63;
-        box-shadow: 0 8px 20px rgba(93, 64, 55, 0.15);
+        border-color: #3F3195;
+        box-shadow: 0 8px 20px rgba(63, 49, 149, 0.15);
     }
 
     .product-title-section {
@@ -72,18 +72,18 @@
         align-items: center;
         margin-bottom: 25px;
         padding-bottom: 20px;
-        border-bottom: 2px solid #f0f0f0;
+        border-bottom: 2px solid #A09EAE;
     }
 
     .product-title-section h2 {
-        color: #5d4037;
+        color: #3F3195;
         font-size: 24px;
         font-weight: 600;
         margin: 0;
     }
 
     .product-type {
-        background: #6d4c41;
+        background: #3F3195;
         color: white;
         padding: 6px 16px;
         border-radius: 20px;
@@ -95,8 +95,8 @@
 
     .product-id {
         font-size: 14px;
-        color: #8d6e63;
-        background: #f8f5f2;
+        color: #3F3195;
+        background: #A09EAE;
         padding: 4px 12px;
         border-radius: 15px;
         margin-top: 8px;
@@ -106,14 +106,14 @@
     .product-price {
         font-size: 36px;
         font-weight: 700;
-        color: #6d4c41;
+        color: #3F3195;
         margin: 30px 0;
         text-align: center;
         padding: 25px;
-        background: #f8f5f2;
+        background: #A09EAE;
         border-radius: 12px;
-        border-left: 5px solid #8d6e63;
-        border-right: 5px solid #8d6e63;
+        border-left: 5px solid #3F3195;
+        border-right: 5px solid #3F3195;
     }
 
     .product-details-grid {
@@ -124,7 +124,7 @@
     }
 
     .detail-section {
-        background: #f8f5f2;
+        background: #A09EAE;
         border-radius: 10px;
         padding: 25px;
         height: 100%;
@@ -132,13 +132,13 @@
 
     .detail-section h3 {
         font-size: 16px;
-        color: #8d6e63;
+        color: #3F3195;
         margin: 0 0 20px 0;
         text-transform: uppercase;
         letter-spacing: 0.5px;
         font-weight: 600;
         padding-bottom: 10px;
-        border-bottom: 2px solid #e0e0e0;
+        border-bottom: 2px solid #A09EAE;
     }
 
     .detail-row {
@@ -153,13 +153,13 @@
     }
 
     .detail-label {
-        color: #666;
+        color: #3F3195;
         font-size: 14px;
         font-weight: 500;
     }
 
     .detail-value {
-        color: #5d4037;
+        color: #3F3195;
         font-weight: 600;
         font-size: 14px;
     }
@@ -187,16 +187,16 @@
     }
 
     .btn-edit {
-        background: #6d4c41;
+        background: #3F3195;
         color: white;
-        box-shadow: 0 4px 12px rgba(93, 64, 55, 0.3);
+        box-shadow: 0 4px 12px rgba(63, 49, 149, 0.3);
         width: 100%;
     }
 
     .btn-edit:hover {
-        background: #5d4037;
+        background: #3F3195;
         transform: translateY(-2px);
-        box-shadow: 0 6px 20px rgba(93, 64, 55, 0.4);
+        box-shadow: 0 6px 20px rgba(63, 49, 149, 0.4);
     }
 
     .danger-card {
@@ -215,20 +215,20 @@
     }
 
     .danger-header svg {
-        color: #c62828;
+        color: #3F3195;
         width: 24px;
         height: 24px;
     }
 
     .danger-title {
-        color: #c62828;
+        color: #3F3195;
         font-size: 18px;
         font-weight: 600;
         margin: 0;
     }
 
     .danger-text {
-        color: #666;
+        color: #3F3195;
         margin: 0 0 20px 0;
         line-height: 1.6;
         font-size: 14px;
@@ -241,7 +241,7 @@
     }
 
     .delete-button-container button {
-        background: #c62828;
+        background: #3F3195;
         color: white;
         padding: 10px 20px;
         border: none;

@@ -1,12 +1,12 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Log in - Carpe Diem Cafe{% endblock %}
+{% block title %}Log in - CAFAE {% endblock %}
 
 {% block body %}
-<div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+<div style="min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #3F3195;">
     <div style="background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); max-width: 400px; width: 100%;">
         
-        <h1 style="text-align: center; color: #5a4a42; margin-bottom: 0.5rem;">Carpe Diem Cafe</h1>
+        <h1 style="text-align: center; color: #3F3195; margin-bottom: 0.5rem;">CAfAE Cafe</h1>
         <p style="text-align: center; color: #666; margin-bottom: 2rem;">Please sign in to continue</p>
 
         {% if error %}
@@ -18,7 +18,7 @@
         <form method="post" action="{{ path('app_login') }}">
             
             <div style="margin-bottom: 1rem;">
-                <label for="inputEmail" style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500;">Email Address</label>
+                <label for="inputEmail" style="display: block; margin-bottom: 0.5rem; color: #3F3195; font-weight: 500;">Email Address</label>
                 <input 
                     type="email" 
                     value="{{ last_username }}" 
@@ -32,7 +32,7 @@
             </div>
 
             <div style="margin-bottom: 1rem;">
-                <label for="inputPassword" style="display: block; margin-bottom: 0.5rem; color: #333; font-weight: 500;">Password</label>
+                <label for="inputPassword" style="display: block; margin-bottom: 0.5rem; color: #3F3195; font-weight: 500;">Password</label>
                 <input 
                     type="password" 
                     name="password" 
@@ -47,14 +47,14 @@
 
             <button 
                 type="submit" 
-                style="width: 100%; padding: 0.75rem; background: #5a4a42; color: white; border: none; border-radius: 5px; font-size: 1rem; font-weight: 600; cursor: pointer; margin-top: 1rem;"
+                style="width: 100%; padding: 0.75rem; background: #3F3195; color: white; border: none; border-radius: 5px; font-size: 1rem; font-weight: 600; cursor: pointer; margin-top: 1rem;"
             >
                 Sign In
             </button>
         </form>
 
         <div style="margin-top: 2rem; padding: 1rem; background: #f5f5f5; border-radius: 5px;">
-            <p style="margin: 0 0 0.5rem 0; font-weight: 600; color: #333;">Test Accounts (for grading)</p>
+            <p style="margin: 0 0 0.5rem 0; font-weight: 600; color: #3F3195;">Test Accounts (for grading)</p>
             <ul style="margin: 0; padding-left: 1.5rem; color: #666; font-size: 0.9rem;">
                 <li><strong>Admin:</strong> admin@carpediem.com / Admin123!</li>
                 <li><strong>Staff:</strong> staff@carpediem.com / Staff123!</li>

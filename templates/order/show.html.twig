@@ -10,7 +10,7 @@
         background: white;
         padding: 40px;
         border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .receipt-header {
@@ -21,14 +21,14 @@
     }
 
     .receipt-header h1 {
-        color: #5d4037;
+        color: #3F3195;
         font-size: 28px;
         margin-bottom: 10px;
     }
 
     .receipt-header .order-number {
         font-size: 20px;
-        color: #6d4c41;
+        color: #3F3195;
         font-weight: 600;
     }
 
@@ -47,14 +47,14 @@
 
     .info-label {
         font-size: 12px;
-        color: #8d6e63;
+        color: #A09EAE;
         text-transform: uppercase;
         margin-bottom: 5px;
     }
 
     .info-value {
         font-size: 16px;
-        color: #5d4037;
+        color: #3F3195;
         font-weight: 600;
     }
 
@@ -84,12 +84,12 @@
     .order-total {
         margin-top: 30px;
         padding-top: 20px;
-        border-top: 2px solid #6d4c41;
+        border-top: 2px solid #A09EAE;
         display: flex;
         justify-content: space-between;
         font-size: 24px;
         font-weight: 700;
-        color: #5d4037;
+        color: #3F3195;
     }
 
     .actions {
@@ -115,30 +115,30 @@
     }
 
     .btn-warning {
-        background: #FF9800;
+        background: #3F3195;
         color: white;
     }
 
     .btn-warning:hover {
-        background: #F57C00;
+        background: #3F3195;
     }
 
     .btn-secondary {
         background: #e0e0e0;
-        color: #5d4037;
+        color: #3F3195;
     }
 
     .btn-secondary:hover {
-        background: #bdbdbd;
+        background: #e0e0e0;
     }
 
     .btn-success {
-        background: #4caf50;
+        background: #3F3195;
         color: white;
     }
 
     .btn-success:hover {
-        background: #388e3c;
+        background: #3F3195;
     }
 
     .receipt-footer {
@@ -146,14 +146,14 @@
         margin-top: 40px;
         padding-top: 20px;
         border-top: 1px dashed #e0e0e0;
-        color: #8d6e63;
+        color: #A09EAE;
         font-size: 14px;
     }
 </style>
 
 <div class="receipt-container">
     <div class="receipt-header">
-        <h1>☕ Carpe Diem Cafe</h1>
+        <h1>☕ CAfAE Cafe</h1>
         <div class="order-number">Order #{{ order.orderNumber }}</div>
     </div>
 
@@ -195,24 +195,18 @@
     <div class="actions">
         {% if order.status == 'pending' %}
             <a href="{{ path('app_order_edit', {'id': order.id}) }}" class="btn btn-warning">
-                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 18px; height: 18px;">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/>
-                </svg>
                 Edit Order
             </a>
         {% endif %}
         <a href="{{ path('app_order_index') }}" class="btn btn-secondary">Back to Orders</a>
         <button onclick="window.print()" class="btn btn-success">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 18px; height: 18px;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/>
-            </svg>
             Print Receipt
         </button>
     </div>
 
     <div class="receipt-footer">
         Thank you for your order!<br>
-        Carpe Diem - Seize the Day ☕
+        CAfAE - Seize the Day ☕
     </div>
 </div>
 

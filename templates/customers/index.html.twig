@@ -9,14 +9,14 @@
         padding: 25px 30px;
         border-radius: 12px;
         margin-bottom: 25px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
         display: flex;
         justify-content: space-between;
         align-items: center;
     }
 
     .page-header h1 {
-        color: #5d4037;
+        color: #3F3195;
         margin: 0;
         font-size: 24px;
         font-weight: 600;
@@ -36,12 +36,13 @@
     }
 
     .btn-primary {
-        background: #6d4c41;
+        background: #3F3195;
         color: white;
     }
 
     .btn-primary:hover {
-        background: #5d4037;
+        background: #3F3195;
+        transform: none;
     }
 
     .btn-sm {
@@ -87,11 +88,11 @@
         background: white;
         padding: 20px;
         border-radius: 12px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .stat-card h3 {
-        color: #8d6e63;
+        color: #3F3195;
         font-size: 14px;
         margin: 0 0 10px 0;
         font-weight: 500;
@@ -100,7 +101,7 @@
     .stat-card .value {
         font-size: 32px;
         font-weight: 700;
-        color: #5d4037;
+        color: #3F3195;
         margin: 0;
     }
 
@@ -108,7 +109,7 @@
         background: white;
         border-radius: 12px;
         padding: 25px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .table {
@@ -123,7 +124,7 @@
     .table th {
         padding: 12px;
         text-align: left;
-        color: #8d6e63;
+        color: #3F3195;
         font-size: 13px;
         font-weight: 600;
     }
@@ -131,7 +132,7 @@
     .table td {
         padding: 15px 12px;
         border-bottom: 1px solid #f8f8f8;
-        color: #5d4037;
+        color: #3F3195;
     }
 
     .table tbody tr:hover {
@@ -172,7 +173,7 @@
 </style>
 
 <div class="page-header">
-    <h1>👥 Customer Management</h1>
+    <h1>Customer Management</h1>
 </div>
 
 <div class="stats-grid">
@@ -193,9 +194,6 @@
 <div class="table-container">
     {% if customers is empty %}
         <div class="no-data">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 60px; height: 60px; margin: 0 auto 15px; display: block; color: #bdc3c7;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
-            </svg>
             <p>No customers found</p>
         </div>
     {% else %}

@@ -3,6 +3,7 @@ when@dev:
         toolbar: false            # Disable toolbar to prevent PHP-CGI crashes
     framework:
         profiler:
+            enabled: false
             collect_serializer_data: false   # Reduce profiler overhead
 
 when@test:

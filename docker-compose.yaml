@@ -4,32 +4,32 @@ services:
     restart: unless-stopped
     environment:
       MYSQL_ROOT_PASSWORD: jim628
-      MYSQL_DATABASE: JimCafeDB
-      MYSQL_USER: dguzman
+      MYSQL_DATABASE: distor_db
+      MYSQL_USER: distor
       MYSQL_PASSWORD: 1234
     ports:
       - "3306:3306"
     volumes:
       - mysql_data:/var/lib/mysql
     networks:
-      - jimzcafe_default
+      - distor_default
 
   phpmyadmin:
     image: phpmyadmin/phpmyadmin
     environment:
       PMA_HOST: mysql
-      PMA_USER: dguzman
+      PMA_USER: distor
       PMA_PASSWORD: 1234
     ports:
-      - "8080:80"
+      - "8085:80"
     depends_on:
       - mysql
     networks:
-      - jimzcafe_default
+      - distor_default
 
 volumes:
   mysql_data:
 
 networks:
-  jimzcafe_default:
+  distor_default:
     driver: bridge

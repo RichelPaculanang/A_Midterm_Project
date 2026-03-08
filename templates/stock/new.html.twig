@@ -6,12 +6,12 @@
     {{ parent() }}
     <style>
         :root {
-            --coffee-dark: #2C1810;
-            --coffee-medium: #6F4E37;
-            --coffee-light: #A67C52;
+            --coffee-dark: #3F3195;
+            --coffee-medium: #3F3195;
+            --coffee-light: #3F3195;
             --cream: #F5E6D3;
             --latte: #E8D5C4;
-            --espresso: #3E2723;
+            --espresso: #3F3195;
             --foam: #FFF8F0;
         }
 
@@ -37,7 +37,7 @@
         }
 
         .header::before {
-            content: "☕";
+            content: "";
             position: absolute;
             font-size: 120px;
             right: -20px;
@@ -79,7 +79,7 @@
         .action-links a:hover {
             background: var(--coffee-medium);
             color: var(--foam);
-            transform: translateX(-5px);
+            transform: none;
         }
 
         .content-card {
@@ -114,7 +114,7 @@
         }
 
         .content-card h2::before {
-            content: "☕";
+            content: "";
             font-size: 1.5rem;
         }
 

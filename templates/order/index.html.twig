@@ -9,14 +9,14 @@
         padding: 25px 30px;
         border-radius: 12px;
         margin-bottom: 25px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
         display: flex;
         justify-content: space-between;
         align-items: center;
     }
 
     .page-header h1 {
-        color: #5d4037;
+        color: #3F3195;
         margin: 0;
         font-size: 24px;
         font-weight: 600;
@@ -36,12 +36,12 @@
     }
 
     .btn-primary {
-        background: #6d4c41;
+        background: #3F3195;
         color: white;
     }
 
     .btn-primary:hover {
-        background: #5d4037;
+        background: #A09EAE;
     }
 
     .btn-sm {
@@ -80,7 +80,7 @@
         background: white;
         border-radius: 12px;
         padding: 25px;
-        box-shadow: 0 2px 8px rgba(93, 64, 55, 0.08);
+        box-shadow: 0 2px 8px rgba(63, 49, 149, 0.08);
     }
 
     .table {
@@ -95,7 +95,7 @@
     .table th {
         padding: 12px;
         text-align: left;
-        color: #8d6e63;
+        color: #3F3195;
         font-size: 13px;
         font-weight: 600;
     }
@@ -103,7 +103,7 @@
     .table td {
         padding: 15px 12px;
         border-bottom: 1px solid #f8f8f8;
-        color: #5d4037;
+        color: #3F3195;
     }
 
     .table tbody tr:hover {
@@ -158,16 +158,13 @@
     .no-data {
         text-align: center;
         padding: 40px;
-        color: #95a5a6;
+        color: #A09EAE;
     }
 </style>
 
 <div class="page-header">
-    <h1>🛒 Orders Management</h1>
+    <h1>Orders Management</h1>
     <a href="{{ path('app_order_new') }}" class="btn btn-primary">
-        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 20px; height: 20px;">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"/>
-        </svg>
         Create New Order
     </a>
 </div>
@@ -183,9 +180,6 @@
 <div class="table-container">
     {% if orders is empty %}
         <div class="no-data">
-            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="width: 60px; height: 60px; margin: 0 auto 15px; display: block; color: #bdc3c7;">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
-            </svg>
             <p>No orders found</p>
         </div>
     {% else %}
